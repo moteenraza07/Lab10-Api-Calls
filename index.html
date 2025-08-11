@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Calls</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <h1>Let's fetch some data</h1>
+
+    <div class="buttonContainer">
+      <button id="fetchData">Data</button>
+      <button id="fetchXhr">Xhr</button>
+    </div>
+    <div id="displayContainer"></div>
+    <form id="form" action="">
+      <h2>Send Data</h2>
+      <input type="text" id="name" placeholder="Enter Your Name" />
+      <input type="text" id="email" placeholder="Enter an Email" />
+
+      <input type="number" id="postId" placeholder="id number" />
+      <select name="" id="method">
+        <option value="POST">POST</option>
+        <option value="PUT">PUT</option>
+      </select>
+      <button class="submit" type="submit">Submit</button>
+    </form>
+  </body>
+</html>
